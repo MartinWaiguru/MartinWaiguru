@@ -53,11 +53,6 @@ Hi there! I'm a Business administration student at the University of the People 
 [![](https://visitcount.itsvg.in/api?id=martinwaiguru&icon=0&color=0)](https://visitcount.itsvg.in)
 
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Ta8jAiAJmV)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Visit%20Profile-orange)](https://leetcode.com/Ta8jAiAJmV/)
-
-<p align="center"><sub>Martin Waiguru · <a href="https://www.gitskins.com/readme-generator?template=community-light-one-vkwm">Light one</a> template by <a href="https://www.gitskins.com/creators/aastha-yadav2">@aastha-yadav2</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
-
 ### 💭 Dev Quote
 
 <p align="center">
