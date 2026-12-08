@@ -46,11 +46,17 @@ Hi there! I'm a Business administration student at the University of the People 
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=MartinWaiguru&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
-### 📈 Contribution Graph
+### 🔝 📈 Contribution Activity
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=MartinWaiguru&bg_color=00000000&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
+![Aastha's Contribution Activity](https://www.gitskins.com/api/section/heatmap?username=martinwaiguru&theme=github-dark&mode=dark)
+---
+[![](https://visitcount.itsvg.in/api?id=martinwaiguru&icon=0&color=0)](https://visitcount.itsvg.in)
+
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/Ta8jAiAJmV)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Visit%20Profile-orange)](https://leetcode.com/Ta8jAiAJmV/)
+
+<p align="center"><sub>Martin Waiguru · <a href="https://www.gitskins.com/readme-generator?template=community-light-one-vkwm">Light one</a> template by <a href="https://www.gitskins.com/creators/aastha-yadav2">@aastha-yadav2</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
 
 ### 💭 Dev Quote
 
